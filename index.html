@@ -8,98 +8,7 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <style>
-        /* Cores personalizadas */
-        :root {
-            --text-black-blueoil: #1a2425;
-            --bg-black-blueoil: #627e81;
-        }
-
-        body {
-            background-color: bisque;
-            background-attachment: fixed;
-            background-image: url("img/OIP.jpg");
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-        }
-
-        #wrap header .logotipo {
-            height: 100px;
-            width: auto;
-        }
-
-        #wrap header small {
-            font-size: 73%;
-        }
-
-        .logged img,
-        .unlogged img {
-            height: 2rem;
-            width: 2rem;
-        }
-
-        @media screen and (min-width: 576px) {
-
-            .logged img,
-            .unlogged img {
-                height: 4rem;
-                width: 4rem;
-            }
-        }
-
-        .logged .dropdown-toggle,
-        .unlogged .dropdown-toggle {
-            color: var(--text-black-blueoil);
-            text-decoration: none;
-        }
-
-        .text-black-blueoil {
-            color: var(--text-black-blueoil);
-        }
-
-        .bg-black-blueoil {
-            background-color: var(--bg-black-blueoil);
-        }
-
-        .navbar-brand img {
-            height: 2.5rem;
-            width: auto;
-        }
-
-        .navbar-brand {
-            opacity: 0;
-            /* visibility: hidden; */
-            display: none;
-            transition: opacity .3s ease;
-        }
-
-        .navbar-brand.show {
-            opacity: 1;
-            /* visibility: visible; */
-            display: block;
-        }
-
-        #wrap header .dropdown-menu {
-            z-index: 10000;
-        }
-
-        /* Links do rodapé usando variáveis do Bootstrap */
-        #wrap footer a {
-            font-size: 1.8rem;
-            color: var(--bs-light);
-        }
-
-        #wrap footer a:hover {
-            color: var(--bs-gray-300);
-        }
-
-        main>.container>.row>section,
-        main>.container>.row>aside {
-            display: flex;
-            flex-direction: column;
-        }
-    </style>
+    <link rel="stylesheet" href="css/main.css">
     <title>MyBootstrap</title>
 </head>
 
@@ -122,25 +31,25 @@
 
                 <!-- Se não tem logado -->
                 <div class="unlogged dropdown d-flex align-items-center gap-2 justify-content-center p-2 ms-sm-auto">
-                    <img class="rounded-circle" src="img/OIP (1).webp" alt="Logue-se!">
-                    <a href="javascript: void(0)" class="dropdown-toggle" data-bs-toggle="dropdown">
+                    <img class="rounded-circle" src="img/OIP (1).webp" alt="Conecte-se!">
+                    <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown">
                         Conecte-se!
                     </a>
                     <ul class="dropdown-menu">
                         <li><a class="dropdown-item" href="javascript: void(0)" data-bs-toggle="modal"
                                 data-bs-target="#myModal">Fazer login</a></li>
-                        <li><a class="dropdown-item" href="javascript: void(0)">Cadastre-se</a></li>
+                        <li><a class="dropdown-item" href="sigup.html">Cadastre-se</a></li>
                     </ul>
                 </div>
 
                 <!-- Se o usuário está logado -->
                 <div class="logged dropdown d-none align-items-center gap-2 justify-content-center p-2 ms-sm-auto">
-                    <img class="rounded-circle" src="https://randomuser.me/api/portraits/men/3.jpg" alt="Nigga da Silva">
+                    <img class="rounded-circle" src="img/OIP (2).webp" alt="Nigga da Silva">
                     <a href="javascript: void(0)" class="dropdown-toggle" data-bs-toggle="dropdown">
                         Nigga da Silva
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="javascript: void(0)">Ver perfil</a></li>
+                        <li><a class="dropdown-item" href="profile.html">Ver perfil</a></li>
                         <li><a class="dropdown-item" href="javascript: void(0)">Sair / Logout</a></li>
                     </ul>
                 </div>
@@ -152,7 +61,7 @@
             <div class="container">
                 <a class="navbar-brand p-0" href="index.html" data-bs-toggle="tooltip"
                     title="MyBootstrap - Melhores Designs" data-bs-placement="bottom">
-                    <img class="rounded" src="img/OIP.webp" alt="Logotipo de MyBootstrap">
+                    <img class="rounded" src="img/OIP.jpg" alt="Logotipo de MyBootstrap">
                 </a>
                 <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
                     data-bs-target="#mynavbar">
@@ -164,19 +73,19 @@
                             <a class="nav-link" href="index.html">Ínicio</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#conteudo">Conteúdo</a>
+                            <a class="nav-link" href="content.html">Conteúdo</a>
                         </li>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button"
                                 data-bs-toggle="dropdown">Sobre</a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#sobre_o_site">Sobre o Site</a></li>
-                                <li><a class="dropdown-item" href="#sobre_o_autor">Sobre o Autor</a></li>
+                                <li><a class="dropdown-item" href="about_site.html">Sobre o Site</a></li>
+                                <li><a class="dropdown-item" href="about_author.html">Sobre o Autor</a></li>
                                 <li>
                                     <hr class="dropdown-divider">
                                 </li>
-                                <li><a class="dropdown-item" href="#faca_contato">Faça Contato</a></li>
-                                <li><a class="dropdown-item" href="#privacidade">Políticas de Privacidade</a></li>
+                                <li><a class="dropdown-item" href="contacts.html">Faça Contato</a></li>
+                                <li><a class="dropdown-item" href="policies.html">Políticas de Privacidade</a></li>
                             </ul>
                         </li>
                     </ul>
@@ -191,7 +100,42 @@
         <main class="flex-grow-1 d-flex">
             <div class="container d-flex">
                 <div class="row flex-grow-1">
-                    <section class="col-md-8 col-lg-9 bg-body pt-3">
+                    <section class=" bg-body pt-3">
+
+
+                        <!-- Carousel -->
+                        <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+                            <!-- Indicators/dots -->
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#demo" data-bs-slide-to="0"
+                                    class="active"></button>
+                                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                            </div>
+
+                            <!-- The slideshow/carousel -->
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="img/forest.webp" alt="Floresta Bonita" class="d-block w-100">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/forest 2.webp" alt="Floresta Floerestal" class="d-block w-100">
+              
+                            </div>
+
+                            <!-- Left and right controls/icons -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#demo"
+                                data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon"></span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#demo"
+                                data-bs-slide="next">
+                                <span class="carousel-control-next-icon"></span>
+                            </button>
+                        </div>
+
+
                         <h2>Título</h2>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque obcaecati reprehenderit ipsa
                             placeat, vitae soluta accusantium dolores rem possimus ut aliquam consectetur ab nobis,
@@ -202,13 +146,6 @@
                             velit
                             fugiat aperiam quos? Recusandae, ut quo.</p>
                     </section>
-
-                    <aside class="col-md-4 col-lg-3 bg-body-secondary pt-3">
-                        <h3>Veja também</h3>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita necessitatibus sint rem
-                            sed.
-                        </p>
-                    </aside>
                 </div>
             </div>
         </main>
@@ -239,7 +176,7 @@
 
                     <div class="alert alert-danger alert-dismissible fade show">
                         <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
-                        <strong>Oooops!</strong> Algo errado não está certo, nigga!
+                        <strong>Oooops!</strong> Algo errado não está certo!
                     </div>
 
                     <form>
@@ -251,7 +188,7 @@
                         <div class="form-floating mt-3 mb-3">
                             <input type="password" class="form-control" id="pwd" placeholder="Enter password"
                                 name="pswd">
-                            <label for="pwd">Senha</label>
+                            <label for="pwd">Password</label>
                         </div>
 
                         <div class="d-flex justify-content-between align-items-center">
@@ -275,27 +212,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
-    <script>
-        // Habilita tooltips do Bootstrap
-        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
-        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
-            return new bootstrap.Tooltip(tooltipTriggerEl)
-        })
-
-        const header = document.querySelector("#wrap > header");
-        const brand = document.querySelector(".navbar-brand");
-
-        const observer = new IntersectionObserver(
-            ([entry]) => {
-                brand.classList.toggle("show", !entry.isIntersecting);
-            },
-            {
-                threshold: 0
-            }
-        );
-
-        observer.observe(header);
-    </script>
+    <script src="js/scripts.js"></script>
 </body>
 
 </html>
